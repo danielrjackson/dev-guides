@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-11-06T17:54:49.257186+00:00",
+  "base_commit": "ef7084cf4cc7b532aa1dbecb22253840de6b6cbb",
+  "scope": "Eleven previously untracked preserved documentation/template sources in the existing dev-guides checkout",
+  "source_review_sha256": "af7fd2a37f7abb9420d2eceabac44f0d4c43427c641e848ae781af955c699fff",
+  "files_verified": 11,
+  "records": [
+    {
+      "path": "docs/AUTHORS.md",
+      "original_and_current_checkout_sha256": "e2433fee71f67e04ac21736bf2f881215dc38839a8ec96f4170e8622fdd1432a",
+      "canonical_git_blob": "c0e5eb7133a9e900de38e4fdbe3fd6dd6dcca6b5",
+      "canonical_git_sha256": "8b6435b8e56353013bda45505ceaa8de386a57cc513b2f655f34da0a244d3172",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/CHANGELOG.md",
+      "original_and_current_checkout_sha256": "704bfabfaa1e1c2a1f219523c9de25ab361f67374945fbc31e552c8dc92cecda",
+      "canonical_git_blob": "7eaa1c2e924be1e82bfd1e4b60b3a83308c16251",
+      "canonical_git_sha256": "c7135d5f7aa268373335c1f88b25cc1cbdee8c88577c9da14d6e42fc0f2817c2",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": true
+    },
+    {
+      "path": "docs/TASKS.md",
+      "original_and_current_checkout_sha256": "e201fabb9f6fe0ea298c61675925681e22040448f9f20400390894d5f98253d6",
+      "canonical_git_blob": "cef18ab8dc7602fa399dd4bc40cab389df1ddef1",
+      "canonical_git_sha256": "2328af3f96cd096c12c808dc9b844e284f575d53dc35241c7195148ff92f261a",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": true
+    },
+    {
+      "path": "docs/dev-guides/ai_assistants.md",
+      "original_and_current_checkout_sha256": "5b86523d8140c67686b8a388a9e7f88d2dc2ef34297e4bd75b1e19953215696a",
+      "canonical_git_blob": "99e904ac2c804d58a3843cb779de3d4bfa9a52fc",
+      "canonical_git_sha256": "f5325b40fd46ba2905a7b8fee9d2145567825d919de68f1c9b42ccaf3a0f806b",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/change_guidelines.md",
+      "original_and_current_checkout_sha256": "0df440b1adbbf3a53668f61c69b89d62722e9fb887918851aa38b90ee1ae81c3",
+      "canonical_git_blob": "45c3313c1bb08bb5800e6c933d37cbf1c21c7af9",
+      "canonical_git_sha256": "e7b4b0e950f01014350d7cc10a79987934c76c138b1a8db526f3449ff8246525",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/change_submission.md",
+      "original_and_current_checkout_sha256": "05ffb9cb08381c7e6ff017cb57460b7f1c8b23a785508e531cd349cc4fe42d12",
+      "canonical_git_blob": "1609f31cc662a0a8060cb26790a592a6166a0861",
+      "canonical_git_sha256": "7231a6d71ede63c789cd0fe3117acd40a39d982d01c2b18a6f3bee6a1e48443e",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/lessons_learned.md",
+      "original_and_current_checkout_sha256": "9d7b689eedbb26138a6a473253f4945f5c21940ac99f464e2976cfbad5a2a906",
+      "canonical_git_blob": "e33100e90aab6c8d80502f0c5e3fd0d1076a7043",
+      "canonical_git_sha256": "82da03db51a28604cc4c4d824fd0cb9ef039965c74e7d7e5bc1e1e5e3b6c8919",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/setup.md",
+      "original_and_current_checkout_sha256": "7040851ba31ae3f97306c8ce3898922f16247538706c5c4bd1310d49bffe890f",
+      "canonical_git_blob": "2741b9a44bec79d5a18977d4b68e6ffb59d8aa0b",
+      "canonical_git_sha256": "94e89407e1114bec4d3f5f4e1c619f6538b2a62f857258a3d4b9d086d15cb637",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/task_instructions.md",
+      "original_and_current_checkout_sha256": "e4c9726baadddc4a60cfd376f212091c60ab850a648978f1e69d794bfe962dd2",
+      "canonical_git_blob": "631160d070460eb863993e877057975a71b61f84",
+      "canonical_git_sha256": "dcbe1776c2f2e90a5fe7ffccd86f6a00c36bc64efae656c01ff33663e18ae9b1",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/dev-guides/testing.md",
+      "original_and_current_checkout_sha256": "49b2fd9ea2c62ad9cdb314078922e1a7c02bfb2e60de0966e6952093c16ea306",
+      "canonical_git_blob": "9afb04f296bb4b27c7de51b6e7b17417f3f7d1d5",
+      "canonical_git_sha256": "3835aede6f67c7b842546dc6ab531909d649120f7ff9fec253c528cd212f4363",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": false
+    },
+    {
+      "path": "docs/templates/changelog/template.md",
+      "original_and_current_checkout_sha256": "d49bc319a92715272001ab694d84135796ecdc54807902aa238cc2bc88690452",
+      "canonical_git_blob": "0cb35b9089f3a19cd1d955f8d9b815dcdb38eb58",
+      "canonical_git_sha256": "68b16165c8fd2345263c4dbf0ed5f9f15e3705b0aaee93c9c8f680173596898b",
+      "exact_native_crlf_roundtrip": true,
+      "unrendered_placeholders_retained": true
+    }
+  ],
+  "original_source_bytes_modified": false,
+  "native_checkout_policy": "CRLF Markdown; normalized LF Git blobs; exact per-file roundtrip verified",
+  "template_rendering_performed": false,
+  "active_task_list_created": false,
+  "external_source_accessed": false,
+  "protected_data_read": false,
+  "other_repositories_changed": false,
+  "limitations": [
+    "Template links, example project names and placeholders are preserved as source; no rendered-project correctness claim",
+    "This receipt covers this library only, not every migration source or artifact",
+    "Independent review is required before publication"
+  ]
+}
